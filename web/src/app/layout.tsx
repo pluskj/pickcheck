@@ -21,9 +21,10 @@ export const metadata: Metadata = {
     google:
       process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION ||
       "2XiZVIMaTlvqy2yl8ekmTR9_Ja0qOdhzS90-oYXXeqA",
-    other: process.env.NEXT_PUBLIC_NAVER_VERIFICATION
-      ? { "naver-site-verification": process.env.NEXT_PUBLIC_NAVER_VERIFICATION }
-      : undefined,
+    other: {
+      "naver-site-verification":
+        process.env.NEXT_PUBLIC_NAVER_VERIFICATION || "3b99199e7f7a66805b56dc7fa4c67154c567e815",
+    },
   },
 };
 
